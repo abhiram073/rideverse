@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #F6B400;
+  --color-background: #050505;
+  --color-card: rgba(255, 255, 255, 0.03);
+  --color-border-card: rgba(255, 255, 255, 0.07);
+  --color-foreground: #ffffff;
+  --color-muted: #A9A9A9;
+
+  --font-bebas: var(--font-bebas-neue);
+  --font-inter: var(--font-inter);
+
+  --radius-card: 24px;
+}
+
+:root {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-inter), sans-serif;
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  cursor: none;
+}
+
+/* Hide default cursor on all elements for custom cursor */
+*, a, button {
+  cursor: none !important;
+}
+
+.glass-card {
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border-card);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-radius: var(--radius-card);
+}
+
+.text-outline {
+  -webkit-text-stroke: 1px rgba(255,255,255,0.4);
+  color: transparent;
+}
+
+/* Premium scrollbar */
+::-webkit-scrollbar {
+  width: 3px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #F6B400;
+  border-radius: 99px;
+}
+
+/* Selection */
+::selection {
+  background: rgba(246, 180, 0, 0.25);
+  color: #ffffff;
+}
